@@ -1,0 +1,25 @@
+[project]
+name = "plate-recognition"
+version = "1.0.0"
+description = "Number plate detection and recognition: classical image processing vs deep learning"
+requires-python = ">=3.11"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["analysis", "app", "classical", "data", "deep", "degrade", "experiments", "pipelines", "restore", "utils"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning"]

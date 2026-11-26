@@ -1,0 +1,2 @@
+model,precision,recall,map50,map50_95
+yolo11n.pt,1.0,1.0,0.995,0.7804

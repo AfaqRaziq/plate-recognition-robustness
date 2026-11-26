@@ -1,0 +1,25 @@
+# Python 3.11
+numpy==1.26.4
+opencv-python==4.10.0.84
+opencv-python-headless==4.10.0.84
+scikit-image==0.24.0
+scipy==1.13.1
+PyYAML==6.0.2
+Pillow==11.0.0
+tqdm==4.67.1
+
+# deep learning (ByteTrack in Ultralytics needs lap)
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.3.40
+lap==0.5.12
+
+# recognition (PaddleOCR is optional: pip install paddlepaddle==2.6.2 paddleocr==2.9.1)
+easyocr==1.7.2
+
+# degradation, analysis, demo
+albumentations==1.4.24
+pandas==2.2.3
+matplotlib==3.9.4
+seaborn==0.13.2
+gradio==5.9.1

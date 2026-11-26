@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.gradio/
+
+# data and models (see README for download links)
+data/raw/
+data/processed/
+data/samples/
+weights/*
+!weights/.gitkeep
+*.pt
+*.pth
+*.onnx
+runs/
+
+# own photos are never committed (privacy)
+data/own/
+
+# local
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
